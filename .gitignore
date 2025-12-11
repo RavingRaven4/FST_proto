@@ -1,0 +1,12 @@
+# Ignore FlexText and raw data
+*.flextext
+data/flex/*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Compiled FSTs
+*.fst
+build/
+
